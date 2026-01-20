@@ -3,8 +3,6 @@
   "extends": [
     "config:recommended",
     ":semanticCommits",
-    ":automergeBranch",
-    ":automergeMinor",
     ":skipStatusChecks",
     ":timezone(Asia/Ho_Chi_Minh)",
     ":disableRateLimiting"
